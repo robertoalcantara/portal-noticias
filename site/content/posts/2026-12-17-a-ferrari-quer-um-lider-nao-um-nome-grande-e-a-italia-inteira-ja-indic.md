@@ -1,0 +1,24 @@
++++
+title = "A Ferrari quer um líder, não um nome grande — e a Itália inteira já indicou seu próprio candidato"
+date = 2026-12-17T17:42:21Z
+author = "Bruno Bandeira"
+summary = "Dias após a renúncia de Vasseur, Benedetto Vigna desconversa sobre Horner, promete autonomia ao novo chefe e revela até o nome do carro de 2027 — enquanto o país inteiro, do barista ao atendente do aluguel de carros, brinca de diretor de equipe."
+categories = ["F1"]
+tags = ["Ferrari", "F1", "Benedetto Vigna", "Fred Vasseur"]
+sources = ["Formula1.com"]
+source_urls = ["https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et"]
+image = "/images/ia/97e67c951e1f5b3b-original.jpg"
+image_credit_name = "Formula1.com"
+image_credit_url = "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et"
+image_provider = "Foto original da matéria-fonte"
+has_cards = true
++++
+A notícia caiu como uma bomba em Maranello: Fred Vasseur renunciou ao comando da Ferrari poucos meses depois de ter recebido apoio público da própria equipe. E, como o calendário às vezes tem senso de humor, o tradicional almoço anual da Ferrari com a imprensa aconteceu poucos dias depois do terremoto. Diante dos jornalistas, o CEO Benedetto Vigna respondeu a cerca de 45 minutos de perguntas, numa coletiva supervisionada por Piero Lardo Ferrari, filho do fundador Enzo, e deixou claro um ponto: o escolhido para 2027 não precisa ser famoso.
+
+‘Não precisamos de nomes grandes. Precisamos de liderança’, disse Vigna, falando em italiano. Para ele, liderança é o produto de dois fatores: a vontade de melhorar e a ‘humildade confiante’ — alguém seguro das próprias capacidades, mas humilde o bastante para entender que ninguém sabe tudo e que o trabalho é feito em equipe. O CEO ainda lembrou do próprio caso: em 2021, quando foi contratado para chefiar a Ferrari, seu nome não era mencionado. ‘Deixo isso aí’, provocou. Enquanto isso, do lado de fora dos muros de Maranello, cada italiano se sente no direito de opinar. O barista que serviu o cappuccino da manhã defendia um plano de cinco anos com um chefe jovem ou, alternativamente, entregar tudo a Christian Horner e tentar ganhar em 2027. Já o atendente do balcão de aluguel de carros em Verona tinha outra proposta: Toto Wolff. Ou Jesus. ‘Precisamos de um milagre.’
+
+Entre os nomes que circulam na imprensa estão o de Horner, ex-chefe da Red Bull que meses antes havia dito que comandar a Ferrari seria um ‘sonho’ — declaração que, na época, provocou o tal apoio público a Vasseur. Aparecem também Andrea Stella, atual chefe da McLaren, e Guenther Steiner, ex-Haas, este último uma sugestão do garçom Luca, que serviu o jantar na véspera. Há ainda opções menos badaladas: Massimo Rivola, CEO da Aprilia Racing no MotoGP e ex-diretor esportivo da Ferrari, e Antonello Coletta, que comanda o programa de WEC da marca. Perguntado sobre se Horner teria as qualidades exigidas, Vigna sorriu e escapou com elegância: ‘Não vou comentar nenhum dos nomes que me apresentarem. Boa tentativa’. Questionado sobre a necessidade de um chefe italiano, foi direto: o problema não é onde a pessoa nasceu, e sim as habilidades para o cargo.
+
+Vigna também tratou de sepultar a versão de que Vasseur trabalhasse com as mãos amarradas. Segundo o CEO, o francês agiu com independência total: decidiu como organizar a equipe e escolheu as pessoas que trouxe, gente que o próprio Vigna diz ter conhecido apenas ali. E garantiu que o próximo chefe terá a mesma autonomia. ‘Caso contrário, você dá uma desculpa às pessoas. Isso é fundamental.’ O prazo também foi estipulado: a definição precisa sair antes do início da temporada de 2027, porque a Scuderia, segundo ele, está pronta.
+
+O capítulo técnico ganhou detalhes concretos: o carro de 2027 se chamará SF-27 e será apresentado em 17 de fevereiro. E, para quem teme que a troca de comando atrase o projeto, Vigna lembrou que chefe de equipe não constrói carro — quem faz isso são os 1.600 profissionais já instalados em Maranello, e não é como se o novo diretor chegasse e começasse a fabricar pistões, cilindros, turbos, baterias e inversores. Sobre a harmonia interna depois de uma temporada de 2026 marcada por embates na pista entre Lewis Hamilton e Charles Leclerc, o CEO admitiu que administrar personalidades e egos é um dos trabalhos mais difíceis de qualquer líder: alguns egos são visíveis, outros nem tanto. E deixou o número que considera mais importante: dois pilotos são relevantes, mas 1.600 pessoas são mais relevantes ainda. Depois da parte séria, os jornalistas ainda puderam acompanhar um ensaio de pit stop de estourar os tímpanos e dar uma volta pelo departamento Classiche — provavelmente o único setor da Ferrari onde ninguém está discutindo quem deve ser o novo chefe.
