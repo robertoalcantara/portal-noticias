@@ -1,0 +1,24 @@
++++
+title = "F1 fecha 2026 com 7,2 milhões nas arquibancadas, Brasil puxando a audiência e 65% do público aprovando as corridas"
+date = 2026-12-21T15:23:19Z
+author = "Bruno Bandeira"
+summary = "Relatório de fim de temporada celebra recorde de público, todas as corridas com ingressos esgotados e 14 recordes de etapa, com crescimento de audiência no Brasil, na Itália e na China"
+categories = ["F1"]
+tags = ["F1", "recordes de público", "audiência", "Liberty Media"]
+sources = ["The Race"]
+source_urls = ["https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/"]
+image = "/images/ia/feab82bc5718e7d4-original.jpg"
+image_credit_name = "The Race"
+image_credit_url = "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/"
+image_provider = "Foto original da matéria-fonte"
+has_cards = true
++++
+A temporada 2026 da Fórmula 1 acabou e o relatório de fim de ano da categoria veio com aquele cheirinho de departamento de marketing em festa. Foram 7,2 milhões de pessoas nos autódromos, recorde histórico e alta de 6% sobre 2025. O GP da Grã-Bretanha liderou com 564 mil espectadores, seguido de Austrália (484 mil) e Estados Unidos, em Austin (467 mil). México, Itália e Bélgica passaram de 400 mil; Canadá e Madri, de 350 mil; Holanda, Áustria, Brasil, Japão, Hungria e Barcelona, de 300 mil cada. A categoria garante que todas as corridas esgotaram os ingressos, inclusive Brasil e México, e que 14 etapas cravaram recordes de público. É o tipo de número que explica por que arquibancada cheia ainda ganha de qualquer live de celular.
+
+Os fãs também tiveram espaço no levantamento. A pesquisa F1 Fan Voice, com 65 mil fãs, apontou que 65% classificaram as corridas de 2026 como boas ou excelentes, alta de 6% em relação a 2025. São Paulo foi a etapa mais bem avaliada, com 88% de aprovação, à frente de Canadá (84%) e Las Vegas (83%). O detalhe curioso é que o resultado aparece apesar do regulamento de 2026, considerado divisivo. O público pode até brigar sobre aerodinâmica no grupo do WhatsApp, mas na hora de dar nota foi bem generoso.
+
+Se o assunto é tela pequena, o Brasil virou protagonista. Com 15 GPs transmitidos em TV aberta pela Globo, o país turbinou os números: o GP de Mônaco teve alta de 540% na audiência em relação a 2025, o Japão subiu 350% e a Grã-Bretanha, 199%. A etapa de São Paulo chegou a 41 milhões de espectadores no Brasil, maior audiência de um único mercado para uma corrida desde 2020 — quando a pandemia e o isolamento mantinham todo mundo em casa, com tempo de sobra para assistir a qualquer coisa. Mônaco e Silverstone aparecem entre as provas com mais de 80 milhões de espectadores globais e crescimento de dois dígitos; em Silverstone, Globo e SporTV3 levaram a corrida a um recorde de 18 milhões de espectadores, a maior audiência do evento em oito anos. Para uma categoria que vive atrás de atenção, o recado é simples: corrida de graça na TV ainda funciona.
+
+O crescimento não foi exclusividade brasileira. Na China, o GP da China subiu 95% sobre 2025, e o país tem cerca de 15 corridas contratadas para transmissão em TV aberta. Na Itália, embalada pelo título de Kimi Antonelli, o mais jovem campeão da F1, a audiência avançou mais de 30%; a prova em casa do piloto registrou 86% mais espectadores, e o GP do México, onde ele foi coroado, teve alta de 71% na audiência italiana. Na Europa, a média é de mais de 45 milhões de espectadores na TV. Nos Estados Unidos, a estreia da Apple TV como emissora da F1 no país rendeu uma estatística curiosa: mais da metade dos espectadores americanos tinha entre 18 e 44 anos, e a maioria assistiu em grupo. A F1 avisou que a audiência está em alta e que, no meio da temporada, as horas assistidas haviam crescido 13% sobre 2025 — mas os números completos do ano não saíram. Transparência, como sempre, aerodinâmica.
+
+O levantamento ainda garante mais de 830 milhões de fãs no mundo, alta de 64% sobre 2018, primeiro ano completo após a compra pela Liberty Media. A base está mais jovem: 43% têm menos de 35 anos e 42% do público é feminino. Nos EUA, são mais de 53 milhões de fãs, avanço de 20% sobre 2024, com mais de um milhão de pessoas passando por Miami, Austin ou Las Vegas durante o ano. A China soma mais de 200 milhões de fãs, à frente da NBA, da Premier League e da Champions League; a Europa tem 130 milhões e fica atrás só do futebol; a Ásia chegou a um recorde de 448 milhões, puxada por Índia, Tailândia e Coreia do Sul; e, na América do Sul, o Brasil lidera o crescimento regional, com alta de 6,4% sobre 2025 e 112 milhões de fãs. Nas redes, a F1 diz ser, pelo sexto ano seguido, a liga esportiva de maior crescimento digital, com alta de 965% nos seguidores desde 2017, mais 14% de seguidores no ano, 45 milhões no Instagram e 4,8 bilhões de visualizações no TikTok. O desafio agora é convencer esse pessoal de que o regulamento de 2026 não precisa de enquete.

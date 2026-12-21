@@ -1,0 +1,22 @@
++++
+title = "Do labirinto de Madri ao beijo na câmera: o 2026 da F1 pelas lentes de Alex O'Connor"
+date = 2026-12-21T20:51:29Z
+author = "Bruno Bandeira"
+summary = "Circuito novo, estreia da Cadillac, pódio italiano fora do pódio e um fotógrafo que trocou o lugar óbvio por uma varanda escondida: a temporada contada pelas imagens que ninguém tinha feito antes"
+categories = ["F1"]
+tags = ["F1", "2026", "Madring", "Hadjar"]
+sources = ["Formula1.com"]
+source_urls = ["https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T"]
+image = "/images/ia/fe4ab408385fe3d4-original.jpg"
+image_credit_name = "Formula1.com"
+image_credit_url = "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T"
+image_provider = "Foto original da matéria-fonte"
+has_cards = true
++++
+Toda temporada de Fórmula 1 tem seu álbum de fotos, e o de 2026 rendeu. O fotógrafo Alex O'Connor passou o ano atrás de velocidade, intensidade e umas caras bem pouco felizes no rádio, e escolheu as imagens que melhor resumem o campeonato. A coleção começa em Madri, onde a F1 voltou depois de um jejum que durava desde 1981. O traçado, batizado de Madring, mistura ruas públicas e trechos permanentes — combinação que sempre rende aquele suspense gostoso de 'será que cabe?'. Na corrida, Kimi Antonelli venceu, com Max Verstappen e Lando Norris no pódio, enquanto Charles Leclerc ficou de fora e Lewis Hamilton abandonou com problemas de freio. O clique, porém, veio de cima: faltando três voltas, O'Connor desistiu do lugar combinado, entrou no 'labirinto' do paddock e achou uma varanda onde mais ninguém estava, exatamente sobre a passarela do pódio. Lá embaixo, um cordão de dançarinas de flamenco e, no momento perfeito, o vermelho da Ferrari de Leclerc passando. Novos circuitos são um sofrimento logístico, admite o fotógrafo — e é justamente por isso que ele adora.
+
+Quem também trocou de endereço foi Isack Hadjar, promovido da Racing Bulls para a Red Bull carregando nas costas a famosa maldição do segundo assento. A temporada teve seus perrengues: uma lesão no pulso o tirou de três etapas e a melhora da equipe na segunda metade do ano veio acompanhada de dores de cabeça com confiabilidade. Ainda assim, aos 22 anos, ele fechou o ano com a primeira pole da carreira, justamente na final em Abu Dhabi. Na corrida, um 'sofrimento' que terminou em oitavo lugar — mas nada que apagasse o sorriso de quem acabou de cravar a pole. Em parc fermé, Hadjar beijou a câmera da transmissão, cena que O'Connor classifica entre as suas favoritas do ano. Vaidade? Nenhuma. Justiça, na verdade.
+
+No México, Sergio Perez viveu aquele tipo de fim de semana que parece roteiro: correndo em casa, pela Cadillac, na sua 300ª largada de Grande Prêmio. 'Nem nos meus melhores sonhos eu teria imaginado', resumiu o mexicano, que soma seis vitórias na carreira e, segundo ele mesmo, usou a volta à categoria para reafirmar que segue entre os melhores do grid. Depois de um ano complicado com a nova equipe, Checo teve o que merecia: uma rua cheia de fãs e uma Cadillac antiga para chamar de carro. Bandeira do México na mão, ele posou para uma das fotos que O'Connor descreve sem cerimônia como 'presidencial'. Coisa que, convenhamos, nenhuma foto de paddock comum vai alcançar tão cedo.
+
+A temporada também teve seus azuis-plenos e seus azuis-cinzentos. Em Abu Dhabi, nas horas em que o dia vira noite durante o terceiro treino livre, o Williams de Carlos Sainz rendeu uma das imagens mais bonitas do ano na saída do trecho do W Hotel, no Circuito de Yas Marina — lugar onde dá para chegar colado nos carros e testar o obturador com luz de sobra. A temporada de Sainz, verdade seja dita, foi de montanha-russa: oitavo lugar em Las Vegas, numa prova de ultrapassagens em série, e depois fora dos pontos tanto no Catar quanto em Abu Dhabi, palco habitual do encerramento desde 2014. Já em Austin, o Circuito das Américas — aquela colagem simpática de curvas inspiradas em Silverstone e Hockenheim — serviu de palco para Antonelli vencer com uma estratégia caprichosa de uma parada só da Mercedes, deixando o título de estreia bem encaminhado para a etapa seguinte, na Cidade do México. Em Madri ele já tinha vencido de novo, e em Austin confirmou que o roteiro era repetir a dose. Quando a temporada começa em um circuito inédito e termina com um francês beijando câmera e um mexicano posando de presidente, o álbum de 2026 praticamente se edita sozinho.
